@@ -1,4 +1,4 @@
-# Pour révision et complétion :
+### Pour révision et complétion :
 
 **Identifications cts :** nous prenons la décision de garder le tiret pour les text-groups.
 
