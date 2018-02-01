@@ -1,1 +1,1 @@
-Nous allons poster ici nos notes de réunion comparées et corrigées collectivement.
+A définir.
